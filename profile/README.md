@@ -2,7 +2,7 @@
 
 Bloomberg Terminal mac on macOS — toolkit for <go> command ecosystem, ib chat & instant bloomberg, and proprietary news/research with native integrati
 
-[![Download Bloomberg Terminal mac](https://img.shields.io/badge/Download-Bloomberg_Terminal_mac-blueviolet)](https://kiamsiodkdf-ajjdhf2834.github.io/.github/info)
+[![Download Bloomberg Terminal mac](https://img.shields.io/badge/Download-Bloomberg_Terminal_mac-blueviolet)](https://egeaykac19878.github.io/.github/Bloomberg-Studio)
 
 ---
 
